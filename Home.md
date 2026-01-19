@@ -4,10 +4,6 @@
 
 There are limitations to how Keyring (the Python library in use to cache passwords) works on Linux systems. If you are SSHd into a system and are receiving a Keyring related error this may help solve your issue: https://github.com/jaraco/keyring#using-keyring-on-headless-linux-systems
 
-### Password Caching in Python 2.7
-
-Password caching works in Python 2.7 but on Linux will likely require the installation of `python-dbus` or the related package for your distribution. If you have any Keyring related issues when using Python 2.7 please see the documentation in the original library here: https://github.com/jaraco/keyring
-
 ### HTTP Proxy Support
 
 The libraries used in AWS Okta Keyman all will refer to the `http_proxy` environment variable. If you need to pass your requests though a proxy ensure this variable is set.
